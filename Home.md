@@ -11,7 +11,7 @@
 Откройте `index.html` в браузере — установка не требуется.
 
 ### Навигация по Wiki
-- [Gameplay](https://github.com/jason4pok/mirea-k) — правила и механики игры  
+- [Gameplay](https://github.com/nick23413/ZmeyMIREA/wiki/Gameplay) — правила и механики игры  
 - [Controls](https://github.com/jason4pok/mirea-k) — управление  
 - [Settings](https://github.com/jason4pok/mirea-k) — настройки звука  
 - [FAQ](https://github.com/jason4pok/mirea-k) — частые вопросы  
